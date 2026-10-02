@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+openai
+pandas
+plotly
+pydantic
+python-dotenv
+pytest
